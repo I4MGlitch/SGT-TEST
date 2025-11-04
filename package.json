@@ -1,0 +1,35 @@
+{
+  "name": "sgttest",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@types/lodash.debounce": "^4.0.9",
+    "antd": "^5.28.0",
+    "axios": "^1.13.1",
+    "better-sqlite3": "^12.4.1",
+    "dayjs": "^1.11.19",
+    "firebase": "^12.5.0",
+    "lodash.debounce": "^4.0.8",
+    "next": "14.2.33",
+    "react": "^18",
+    "react-dom": "^18",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.33",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
