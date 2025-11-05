@@ -2,6 +2,7 @@ import "antd/dist/reset.css";
 import React from "react";
 import { Inter } from "next/font/google";
 import AppLayout from "@/components/AppLayout";
+import { AuthProvider } from "@/context/AuthContext";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -14,7 +15,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body className={inter.className}>
-        <AppLayout>{children}</AppLayout>
+        <AuthProvider>
+          {children}
+        </AuthProvider>
       </body>
     </html>
   );

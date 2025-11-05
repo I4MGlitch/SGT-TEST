@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SGT Product Management System
+
+A web application for managing product data built with Next.js, TypeScript, and Ant Design.
+
+## Technology Used
+
+- Next.js 14
+- TypeScript
+- Ant Design
+- SQLite
+- Axios
 
 ## Getting Started
 
-First, run the development server:
+## Setup
 
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Start development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Login Credentials
 
-## Learn More
+Username: admin
+Password: admin123
 
-To learn more about Next.js, take a look at the following resources:
+## Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Product management (create, edit, delete)
+- Search and filter products
+- Authentication
+- Responsive design
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Available Commands
 
-## Deploy on Vercel
+```bash
+npm run dev    # Start development server
+npm run build  # Build for production
+npm start      # Start production server
+npm run lint   # Run linting
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Catatan
+
+Sebagai developer dengan latar belakang Angular, ini adalah pengalaman pertama saya menggunakan Next.js dan teknologi terkait. Dalam proses pengembangan aplikasi ini, saya berusaha sebaik mungkin untuk menyelesaikan test yang diberikan. Meskipun baru mengenal framework ini, saya telah berupaya memahami dan mengimplementasikan berbagai fitur dengan memanfaatkan berbagai sumber pembelajaran.
+
+Beberapa sumber yang membantu saya dalam pengembangan:
+- Tutorial dari YouTube
+- Dokumentasi Next.js dan Ant Design
+- Bantuan AI (GitHub Copilot)
+- Referensi dari berbagai contoh proyek
+
+Saya menyadari bahwa beberapa bagian kode tidak sepenuhnya original dan terinspirasi dari berbagai sumber, namun hal ini merupakan bagian dari proses pembelajaran saya dalam menguasai teknologi baru. Terima kasih atas kesempatan yang diberikan untuk mengerjakan test ini.
